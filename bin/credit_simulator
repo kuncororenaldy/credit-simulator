@@ -1,0 +1,2 @@
+#!/bin/bash
+mvn -q clean compile exec:java -Dexec.mainClass="com.creditsimulator.App" -Dexec.args="$1"
